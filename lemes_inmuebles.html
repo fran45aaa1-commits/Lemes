@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lemes Inmuebles | Solidez y Exclusividad</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#000000",
+                      "inverse-surface": "#2e3132",
+                      "on-secondary-fixed": "#261900",
+                      "on-surface-variant": "#44474c",
+                      "surface": "#f8f9fa",
+                      "deep-navy": "#0D1B2A",
+                      "secondary-fixed-dim": "#e9c176",
+                      "surface-container-highest": "#e1e3e4",
+                      "on-background": "#191c1d",
+                      "inverse-primary": "#bac8dc",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-dim": "#d9dadb",
+                      "outline": "#74777d",
+                      "primary-fixed": "#d6e4f9",
+                      "primary-container": "#0f1c2c",
+                      "on-surface": "#191c1d",
+                      "surface-container": "#edeeef",
+                      "error": "#ba1a1a",
+                      "on-tertiary-container": "#6d86a5",
+                      "on-tertiary-fixed": "#001d36",
+                      "surface-variant": "#e1e3e4",
+                      "primary-fixed-dim": "#bac8dc",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed-variant": "#3a4859",
+                      "on-secondary-container": "#785a1a",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-fixed": "#d1e4ff",
+                      "surface-bright": "#f8f9fa",
+                      "on-tertiary-fixed-variant": "#2f4865",
+                      "charcoal-grey": "#1B263B",
+                      "surface-tint": "#525f71",
+                      "on-primary-container": "#778598",
+                      "tertiary-container": "#001d36",
+                      "inverse-on-surface": "#f0f1f2",
+                      "primary": "#000000",
+                      "secondary-fixed": "#ffdea5",
+                      "on-tertiary": "#ffffff",
+                      "champagne-gold": "#C5A059",
+                      "on-secondary": "#ffffff",
+                      "surface-container-high": "#e7e8e9",
+                      "error-container": "#ffdad6",
+                      "outline-variant": "#c4c6cc",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed-dim": "#afc9ea",
+                      "secondary": "#775a19",
+                      "on-primary": "#ffffff",
+                      "secondary-container": "#fed488",
+                      "on-secondary-fixed-variant": "#5d4201",
+                      "off-white": "#F8F9FA",
+                      "background": "#f8f9fa",
+                      "on-primary-fixed": "#0f1c2c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "80px",
+                      "gutter": "24px",
+                      "base": "8px",
+                      "section-gap": "120px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": ["Libre Caslon Text"],
+                      "label-caps": ["Hanken Grotesk"],
+                      "display-lg": ["Libre Caslon Text"],
+                      "headline-md": ["Libre Caslon Text"],
+                      "button": ["Hanken Grotesk"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "body-md": ["Hanken Grotesk"],
+                      "headline-sm": ["Libre Caslon Text"]
+              },
+              "fontSize": {
+                      "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                      "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { background-color: #F8F9FA; }
+        .hero-gradient { background: linear-gradient(to bottom, rgba(13, 27, 42, 0.4), rgba(13, 27, 42, 0.7)); }
+        .glass-card { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .property-card-hover:hover { box-shadow: 0 20px 40px -15px rgba(13, 27, 42, 0.1); transform: translateY(-4px); transition: all 0.4s ease; }
+        .stagger-border::after { content: ''; position: absolute; width: 100%; height: 100%; border: 1px solid #C5A059; top: 12px; left: 12px; z-index: -1; }
+    </style>
+</head>
+<body class="font-body-md text-on-surface overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-surface fixed top-0 w-full z-50 border-b border-charcoal-grey/15 h-20">
+<div class="flex justify-between items-center h-full px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto">
+<div class="font-headline-sm text-headline-sm tracking-tighter text-deep-navy">
+                Lemes Inmuebles
+            </div>
+<div class="hidden md:flex gap-10 font-button text-button uppercase tracking-widest text-on-surface-variant">
+<a class="text-champagne-gold border-b border-champagne-gold pb-1 hover:text-champagne-gold transition-colors duration-300" href="#">Properties</a>
+<a class="hover:text-champagne-gold transition-colors duration-300" href="#">Services</a>
+<a class="hover:text-champagne-gold transition-colors duration-300" href="#">About Us</a>
+</div>
+<a class="bg-deep-navy text-off-white px-6 py-2 font-button text-button uppercase tracking-widest hover:opacity-80 transition-opacity" href="#tasaciones">
+                Tasaciones
+            </a>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Background" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDydXYirPkaaeso6uHr_Cv_HgNrXCg2DZUqh0W6xtXWVHqqV3Lcdd1WPkkiCawQe1Rryfj32w11l9Jgs-HLaRmcqAoITcdqg2RH3W3PjMbuN2XxHVlJ2BwZ3mxEeyDYlAR5_c6WkdLl438UkdX7Ps5zZPeRmf8crqiWzbkwQ2W-D7W1fn8eTm6yVDIWNIP3pFL4X3q6yLHFH0LTj59_CTDqNA1W1_Qm1_z_8K6d9WEHN0pjnJ3WpwLSVFDCqx0-YTE4zgO3gIFUsac"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-3xl">
+<h1 class="text-white font-display-lg-mobile md:text-display-lg md:font-display-lg mb-6 leading-tight">
+                    Solidez y Exclusividad en su Próxima Inversión
+                </h1>
+<p class="text-off-white font-body-lg text-body-lg mb-12 opacity-90">
+                    Más de 30 años de trayectoria transformando el mercado inmobiliario con integridad y visión arquitectónica.
+                </p>
+<div class="glass-card p-4 md:p-6 shadow-2xl flex flex-col md:flex-row gap-4">
+<div class="flex-1 space-y-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Tipo de Propiedad</span>
+<select class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-deep-navy">
+<option>Residencial</option>
+<option>Comercial</option>
+<option>Lote</option>
+</select>
+</div>
+<div class="hidden md:block w-px bg-charcoal-grey/15"></div>
+<div class="flex-1 space-y-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Ubicación</span>
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-deep-navy placeholder-outline" placeholder="¿Dónde busca?" type="text"/>
+</div>
+<div class="hidden md:block w-px bg-charcoal-grey/15"></div>
+<div class="flex-1 space-y-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Precio Máximo</span>
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-deep-navy" placeholder="USD" type="text"/>
+</div>
+<button class="bg-deep-navy text-white px-8 py-4 font-button text-button flex items-center justify-center gap-2 group">
+<span class="material-symbols-outlined text-[20px]">search</span>
+                        BUSCAR
+                    </button>
+</div>
+</div>
+</div>
+</header>
+<!-- Services Section -->
+<section class="py-section-gap max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-20">
+<div class="group relative overflow-hidden h-[400px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A luxurious interior of a modern real estate office featuring deep navy blue accents, gold metallic trim, and high-end marble surfaces. The space is illuminated by warm recessed lighting, creating an atmosphere of exclusivity and professional trust. A large glass desk sits in the center, reflecting the architectural precision of the room's minimalist design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdmVOpqDfb-Vqa0A4kSOl8WNaQLFp48KesgK4zFHGRaXK517RN-lyKELyz66GOV05_-oy9fN4odR_chcBrd304b_Zhpj_BnfYD5LW5fF7FME4faweKtMU1TLv8nZdx8j7lmW2bG_iyE7VJeUgB_GohrLx3mCwRecIXZYJvpkQdsGAXminpHMcXyYr17_nDGGA594iZ1eJ_0eNtCmSg-kwi-Ccxov45lIVngMup9odbxZAN6QIfV26FECVrNQlNAIE-GdAii14qTw0"/>
+<div class="absolute inset-0 bg-deep-navy/40 group-hover:bg-deep-navy/20 transition-all duration-300 p-12 flex flex-col justify-end">
+<h3 class="text-white font-headline-md text-headline-md mb-4">Venta</h3>
+<p class="text-off-white opacity-80 mb-6">Asesoramiento estratégico para maximizar el valor de su patrimonio.</p>
+<a class="text-champagne-gold font-button text-button uppercase tracking-widest flex items-center gap-2" href="#">Explorar <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<div class="group relative overflow-hidden h-[400px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A wide-angle view of a contemporary luxury penthouse balcony overlooking a twilight cityscape. The scene features minimalist outdoor furniture with clean lines, high-contrast black and white cushions, and a subtle champagne gold accent on a designer floor lamp. The lighting is soft and atmospheric, highlighting the sleek glass railings and the architectural elegance of the high-net-worth residence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9FkttCuJtdje-orjgTighXYUkTk5LY5CaEDuFNUlFQlSSX2f44ZDTAI3aRHzZFVEw4sHJ_FlgRc7sWXuSpw3fhP9kbiHgssPfLuM0P0ri67kpsScOmrOs8neMpXsmW5O99tuxXcptwjWfy6KQ4J3ms5k4tRlExve14KT20yTEfF8XGFl9wKhToULS7mU0uXV8gDqNQzeTxz9IIrFjf4OVByemHgix_CK0vOKYU_cv3a_P1m7e5WUpY2fXmE6zFCyvIvqZh4I9oBI"/>
+<div class="absolute inset-0 bg-deep-navy/40 group-hover:bg-deep-navy/20 transition-all duration-300 p-12 flex flex-col justify-end">
+<h3 class="text-white font-headline-md text-headline-md mb-4">Alquileres</h3>
+<p class="text-off-white opacity-80 mb-6">Propiedades seleccionadas bajo los más altos estándares de calidad.</p>
+<a class="text-champagne-gold font-button text-button uppercase tracking-widest flex items-center gap-2" href="#">Ver Disponibles <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-12 flex flex-col md:flex-row items-center justify-between border-l-4 border-champagne-gold" id="tasaciones">
+<div class="max-w-2xl mb-8 md:mb-0">
+<h2 class="font-headline-md text-headline-md text-deep-navy mb-4">Tasaciones Profesionales</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Conozca el valor real de su propiedad con un informe técnico detallado realizado por nuestros expertos certificados.</p>
+</div>
+<button class="border-2 border-champagne-gold text-champagne-gold px-10 py-4 font-button text-button uppercase tracking-widest hover:bg-champagne-gold hover:text-white transition-all duration-300">
+                Solicitar Tasación
+            </button>
+</div>
+</section>
+<!-- Featured Properties -->
+<section class="bg-white py-section-gap">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="font-label-caps text-label-caps text-champagne-gold uppercase">Selección Exclusiva</span>
+<h2 class="font-display-lg-mobile md:font-display-lg text-deep-navy mt-2">Propiedades Destacadas</h2>
+</div>
+<a class="hidden md:block font-button text-button text-on-surface-variant hover:text-champagne-gold transition-colors" href="#">Ver Catálogo Completo</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="property-card-hover group">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img alt="Penthouse Puerto Madero" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6bwfQFnYY_9tMUmzLigRK13IYPEhrFh4aVyfhSLFHfXuGb9aho4nhflA0zcVKO1D9gfEnXd5O-NOhJZBLYPYzCjMG0psLN7sJa8I149M_80VS5rlyFV6N1dY7EB0aU59v6acIDNRc1U-9ZMDP_Xti56htfLat9dlae7V_ENyzKvnRgONCz9KltQiYxBC_xGPmPRbwy1Wz0kL1FT9px6yUUvu32NhUwnJqKxAjMj3hFu5qD1VEgYfjvsA6tFNJ4M9msNb2Ib5GZfM"/>
+<div class="absolute top-4 left-4 bg-deep-navy text-white text-[10px] px-3 py-1 font-button tracking-widest">FOR SALE</div>
+</div>
+<div class="py-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-deep-navy">Penthouse de Lujo - Puerto Madero</h3>
+<p class="font-body-md text-on-surface-variant">4 Ambientes | 220 m²</p>
+<p class="text-champagne-gold font-bold text-lg">USD 1.200.000</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="property-card-hover group">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img alt="Residencia Nordelta" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeH1G9x_7QoEVc-KnDbBCuH6BDXvC467IR9zynXSriP9brzUKLizDpseIEDseXDidaKHamre2rrI6hPhLq6bez_romMqwLGMDcq_nC-tQCE_tza8jq2iBAPXm-Q9LxU5YmyQM7Yq-01p8O2AFTQE01itnYL60TPn9t0EfpE7CXr3oZ7e4JE3eviVVlwxKdFbDzSg5xQJ2bsIaRw1JxmgbU9sDgfh5sRDY1cBruuXMG6fn5IJ3TzEV_cXofqJXldrJ5oWZ-xomzncA"/>
+<div class="absolute top-4 left-4 bg-deep-navy text-white text-[10px] px-3 py-1 font-button tracking-widest">NEW LISTING</div>
+</div>
+<div class="py-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-deep-navy">Residencia Moderna - Nordelta</h3>
+<p class="font-body-md text-on-surface-variant">5 Ambientes | 450 m²</p>
+<p class="text-champagne-gold font-bold text-lg">USD 850.000</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="property-card-hover group">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img alt="Apartment Belgrano" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFkIN5lan57dIZ8qr0ovIYx7fTClOzKeboYIKD28b7546-N6zpmregPEOJD057SbImHBhSZaQ76CLpGd-bo96Zv4Kt-JBsEV9XySGwVXByk2dDYd7Cft17i9ra_W6YK_63j267oK7ZI3-fneAxpzEWYbX1R0KGuD7WE7X1JC6ZgFjsH6Ux9bDJTdcdLcAIS_gfjH8hQelrixCkYdOVxPq-l5gzYpoV07qLM9rBl2TzWBCFIa2rJIKf2gTRt-xvFCxpkxflbo2HVPQ"/>
+</div>
+<div class="py-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-deep-navy">Sky View Apartment - Belgrano</h3>
+<p class="font-body-md text-on-surface-variant">3 Ambientes | 140 m²</p>
+<p class="text-champagne-gold font-bold text-lg">USD 650.000</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Authority Section -->
+<section class="py-section-gap overflow-hidden">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="stagger-border">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A low-angle shot of a sleek, modernist glass skyscraper reflecting a clear blue sky. The building features clean horizontal lines and precise architectural detailing, embodying a legacy of strength and professional integrity. The overall aesthetic is minimalist and high-end, utilizing a palette of deep navy blues and bright, clean whites in a sophisticated light-mode setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI6sp6H-Wvd-GRGJhrM2l5SwURGndTCbvd80aQmjpSkkGqqxG1J07WOkvo1GN_98XonN-n3ghbOtzhVNw9yNSihWY_n35oCWDEnwsy2PFGHNzz19fRSzAw9TH7lvM0hwdy7CN6oysfuM7wRJe_rRXvqIYHhaenGpgZyIlctcwvlVKUEp8USmqQrMzD4L-LE7TolURq3OFADznVZlfNR20l6eWLZ7__n4ThgWSx232NKNuXlaswjjpKUZKT1gWhG8K8VFaAXFwYFEo"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-deep-navy text-off-white p-10 hidden md:block">
+<span class="text-5xl font-display-lg block mb-2">20+</span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Años de Trayectoria</span>
+</div>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-champagne-gold uppercase block mb-4">Nuestra Identidad</span>
+<h2 class="font-display-lg text-deep-navy mb-8">Trayectoria y Confianza</h2>
+<div class="space-y-6 font-body-lg text-body-lg text-on-surface-variant">
+<p>En Lemes Inmuebles, entendemos que una propiedad no es solo un activo, es una visión. Nuestra ética profesional se basa en la transparencia absoluta y el compromiso con la excelencia.</p>
+<p>Brindamos un servicio personalizado que trasciende la simple intermediación, convirtiéndonos en socios estratégicos de nuestros clientes en cada etapa de su inversión.</p>
+</div>
+<div class="grid grid-cols-2 gap-8 mt-12">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-champagne-gold text-3xl">verified_user</span>
+<h4 class="font-button text-button uppercase text-deep-navy">Ética Profesional</h4>
+</div>
+<div class="space-y-2">
+<span class="material-symbols-outlined text-champagne-gold text-3xl">partner_exchange</span>
+<h4 class="font-button text-button uppercase text-deep-navy">Atención Personalizada</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap bg-deep-navy text-white">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24">
+<div>
+<h2 class="font-display-lg mb-6">Contáctenos para una asesoría personalizada</h2>
+<p class="font-body-lg opacity-70 mb-12">Nuestros directores están a su disposición para discutir sus objetivos de inversión y brindarle una perspectiva experta sobre el mercado.</p>
+<div class="space-y-8">
+<a class="flex items-center gap-6 group" href="https://www.instagram.com/lemesinmueblesre">
+<div class="w-16 h-16 border border-white/20 flex items-center justify-center group-hover:border-champagne-gold transition-colors">
+<span class="material-symbols-outlined text-champagne-gold">chat</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps opacity-50 uppercase block">WhatsApp Business</span>
+<span class="text-xl font-body-md">Contactanos</span>
+</div>
+</a>
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 border border-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-champagne-gold">location_on</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps opacity-50 uppercase block">Oficina Central</span>
+<span class="text-xl font-body-md">Alem 674, Santa Rosa 6300</span>
+</div>
+</div>
+</div>
+</div>
+<form class="space-y-8">
+<div class="group border-b border-white/20 focus-within:border-champagne-gold transition-colors pb-2">
+<label class="font-label-caps text-label-caps uppercase opacity-50 block mb-2">Nombre Completo</label>
+<input class="bg-transparent border-none w-full p-0 text-lg focus:ring-0 placeholder-white/20" placeholder="Escriba su nombre..." type="text"/>
+</div>
+<div class="group border-b border-white/20 focus-within:border-champagne-gold transition-colors pb-2">
+<label class="font-label-caps text-label-caps uppercase opacity-50 block mb-2">Email</label>
+<input class="bg-transparent border-none w-full p-0 text-lg focus:ring-0 placeholder-white/20" placeholder="ejemplo@email.com" type="email"/>
+</div>
+<div class="group border-b border-white/20 focus-within:border-champagne-gold transition-colors pb-2">
+<label class="font-label-caps text-label-caps uppercase opacity-50 block mb-2">Mensaje / Interés</label>
+<textarea class="bg-transparent border-none w-full p-0 text-lg focus:ring-0 placeholder-white/20 resize-none" placeholder="¿En qué podemos ayudarlo?" rows="4"></textarea>
+</div>
+<button class="w-full bg-champagne-gold text-deep-navy font-button text-button py-5 uppercase tracking-widest hover:bg-white transition-colors duration-300">
+                        Enviar Consulta
+                    </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-deep-navy pt-section-gap pb-20 border-t border-white/10">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-6 space-y-6">
+<div class="font-headline-sm text-headline-sm text-champagne-gold">
+                        Lemes Inmuebles
+                    </div>
+<p class="font-body-md text-surface-variant max-w-sm">
+                        Ventas y alquileres en Santa Rosa. Tu próxima propiedad está acá.
+                    </p>
+</div>
+<div class="md:col-span-3 space-y-4">
+<h5 class="text-white font-button uppercase tracking-widest text-xs">Menú</h5>
+<ul class="space-y-2 text-surface-variant font-body-md">
+<li><a class="hover:text-champagne-gold transition-colors" href="#">Propiedades</a></li>
+<li><a class="hover:text-champagne-gold transition-colors" href="#">Nosotros</a></li>
+<li><a class="hover:text-champagne-gold transition-colors" href="#">Tasaciones</a></li>
+<li><a class="hover:text-champagne-gold transition-colors" href="#">Contacto</a></li>
+</ul>
+</div>
+<div class="md:col-span-3 space-y-4">
+<h5 class="text-white font-button uppercase tracking-widest text-xs">Legal</h5>
+<ul class="space-y-2 text-surface-variant font-body-md">
+<li><a class="hover:text-champagne-gold transition-colors" href="#">Política de Privacidad</a></li>
+<li><a class="hover:text-champagne-gold transition-colors" href="#">Términos y Condiciones</a></li>
+<li><a class="hover:text-champagne-gold transition-colors" href="#">Cookies</a></li>
+</ul>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-surface-variant text-sm">
+<span>© 2025 Lemes Inmuebles. Todos los derechos reservados.</span>
+<div class="flex gap-6">
+<a class="hover:text-champagne-gold" href="#">LinkedIn</a>
+<a class="hover:text-champagne-gold" href="#">Instagram</a>
+<a class="hover:text-champagne-gold" href="#">Facebook</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for the navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>
